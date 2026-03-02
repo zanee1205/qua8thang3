@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Button Love Valentine ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pattaya&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style/style.css" />
+</head>
+
+<body>
+  <!-- lock screen requiring 6-digit code -->
+  <div class="login-screen" id="loginScreen">
+    <div class="login-box">
+      <img src="./style/photo.jpg" alt="Profile" class="login-image" onerror="this.style.display='none'" />
+      <div class="login-display" id="loginDisplay">
+        <span class="dot" id="dot1"></span>
+        <span class="dot" id="dot2"></span>
+        <span class="dot" id="dot3"></span>
+        <span class="dot" id="dot4"></span>
+        <span class="dot" id="dot5"></span>
+        <span class="dot" id="dot6"></span>
+      </div>
+      <div class="warning-text" id="warningText"></div>
+      <div class="keypad">
+        <button class="key">1</button>
+        <button class="key">2</button>
+        <button class="key">3</button>
+        <button class="key">4</button>
+        <button class="key">5</button>
+        <button class="key">6</button>
+        <button class="key">7</button>
+        <button class="key">8</button>
+        <button class="key">9</button>
+        <div></div>
+        <button class="key">0</button>
+        <button class="key" id="backKey">⌫</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene" id="scene" data-bg="stars">
+    <div class="stars-container" id="starsContainer"></div>
+    <div class="heart-container">
+      <button class="heart-btn" id="heartBtn">
+        <span class="heart">
+          <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="g" cx="50%" cy="40%" r="70%">
+                <stop offset="0%" stop-color="#ff5f7a" />
+                <stop offset="40%" stop-color="#ff2b4f" />
+                <stop offset="100%" stop-color="#c91534" />
+              </radialGradient>
+            </defs>
+            <path class="core"
+              d="M100,162.2C17.7,99.5,6,77.5,6,52.3C6,27.1,27.1,6,52.3,6c15.4,0,30.8,7.7,40,20.6l7.7,9.6l7.7-9.6 c9.2-12.9,24.6-20.6,40-20.6c25.2,0,46.3,21.1,46.3,46.3c0,25.2-11.7,47.2-94,109.9L100,162.2L100,162.2z"
+              fill="url(#g)" />
+            <path class="shine"
+              d="M73 47c-12 0-23 6-29 16-2 3-1 7 2 9 3 2 7 1 9-2 4-7 12-11 20-11 4 0 7-3 7-7s-3-5-9-5Z" />
+          </svg>
+        </span>
+      </button>
+    </div>
+
+    <div class="music-player" id="musicPlayer">
+      <button class="toggle-btn" id="toggleBtn" aria-label="Toggle Music Player">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" id="toggleIcon">
+          <path d="M7 10l5 5 5-5z" />
+        </svg>
+      </button>
+      <button class="play-pause-btn" id="playPauseBtn">
+        <svg id="playIcon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 5v14l11-7z" />
+        </svg>
+        <svg id="pauseIcon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="display: none">
+          <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+        </svg>
+      </button>
+      <div class="progress-container">
+        <div class="song-info">Giai điệu tình yêu - Zanee. 💖</div>
+        <div class="progress-bar" id="progressBar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="time-display">
+          <span id="currentTime">0:00</span>
+          <span id="totalTime">0:00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="audioPlayer" loop>
+    <source src="./style/nhac.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="./style/script.js"></script>
+</body>
+
+
+</html>
